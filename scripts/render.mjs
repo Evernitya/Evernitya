@@ -167,6 +167,7 @@ for (const t of ['light', 'dark']) {
     files[`hero-${sfx}.svg`] = hero(t, narrow);
     files[`label-works-${sfx}.svg`] = label(t, narrow, 'SELECTED WORK', '一些作品');
     files[`label-about-${sfx}.svg`] = label(t, narrow, 'ABOUT', '关于我');
+    files[`label-snake-${sfx}.svg`] = label(t, narrow, 'CONTRIBUTIONS', '贡献足迹');
     files[`about-${sfx}.svg`] = about(t, narrow);
     files[`footer-${sfx}.svg`] = footer(t, narrow);
     work.forEach((it, i) => { files[`work-${it.slug}-${sfx}.svg`] = workCard(t, narrow, it, i); });

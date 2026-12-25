@@ -42,6 +42,20 @@
 
 <p>
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/label-snake-narrow-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/label-snake-narrow-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/label-snake-dark.svg">
+    <img src="assets/label-snake-light.svg" alt="贡献足迹 · contributions" width="100%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Evernitya/Evernitya/output/snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Evernitya/Evernitya/output/snake-light.svg">
+    <img src="https://raw.githubusercontent.com/Evernitya/Evernitya/output/snake-light.svg" alt="GitHub 贡献蛇形图" width="100%">
+  </picture>
+</p>
+
+<p>
+  <picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/label-about-narrow-dark.svg">
     <source media="(max-width: 600px)" srcset="assets/label-about-narrow-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/label-about-dark.svg">
