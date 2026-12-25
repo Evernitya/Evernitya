@@ -1,10 +1,10 @@
 <p>
-  <a href="https://lyxowo.top"><picture>
+  <picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-narrow-dark.svg">
     <source media="(max-width: 600px)" srcset="assets/hero-narrow-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
     <img src="assets/hero-light.svg" alt="Evernity — 独立思考，明辨是非" width="100%">
-  </picture></a>
+  </picture>
 </p>
 
 <p>
@@ -57,7 +57,7 @@
 
 <p align="center">
   <samp>
-    <a href="https://lyxowo.top">blog</a> ·
+    blog</a> ·
     <a href="https://github.com/Evernitya?tab=repositories">repos</a> ·
     <a href="https://github.com/Evernitya/nocturne">nocturne</a>
   </samp>

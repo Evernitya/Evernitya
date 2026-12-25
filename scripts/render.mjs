@@ -74,7 +74,7 @@ ${stars(t, W, H)}
   <rect x="${narrow ? 32 : 64}" y="${narrow ? 124 : 70}" width="28" height="3" fill="${p.accent}"/>
   <text x="${narrow ? 30 : 60}" y="${textY}" font-size="${titleSize}" font-weight="700" letter-spacing="-1.5" fill="${p.ink}">Evernity</text>
   <text x="${narrow ? 32 : 64}" y="${narrow ? 254 : 196}" font-size="${narrow ? 19 : 22}" fill="${p.ink}">独立思考，明辨是非</text>
-  <text x="${narrow ? 32 : 64}" y="${narrow ? 284 : 226}" font-family="${SANS}" font-size="${narrow ? 13 : 14}" fill="${p.muted}">把想法做成能跑的小东西 · lyxowo.top</text>
+  <text x="${narrow ? 32 : 64}" y="${narrow ? 284 : 226}" font-family="${SANS}" font-size="${narrow ? 13 : 14}" fill="${p.muted}">把想法做成能跑的小东西</text>
 </g>
 <path d="M0 ${hillsY + 26} C${W * 0.18} ${hillsY - 10}, ${W * 0.32} ${hillsY + 34}, ${W * 0.5} ${hillsY + 6} S${W * 0.82} ${hillsY - 22}, ${W} ${hillsY + 14} V${H} H0 Z" fill="${p.hill1}" opacity="0.75"/>
 <path d="M0 ${hillsY + 54} C${W * 0.22} ${hillsY + 26}, ${W * 0.4} ${hillsY + 70}, ${W * 0.58} ${hillsY + 42} S${W * 0.85} ${hillsY + 34}, ${W} ${hillsY + 52} V${H} H0 Z" fill="${p.hill2}" opacity="0.7"/>
@@ -138,7 +138,7 @@ function about(t, narrow) {
 <path d="M${lx + logo * 0.62} ${ly + logo * 0.22} A${logo * 0.27} ${logo * 0.27} 0 1 0 ${lx + logo * 0.7} ${ly + logo * 0.66} A${logo * 0.22} ${logo * 0.22} 0 0 1 ${lx + logo * 0.62} ${ly + logo * 0.22} Z" fill="${p.accent}"/>
 <circle cx="${lx + logo * 0.72}" cy="${ly + logo * 0.25}" r="2" fill="${p.ink}"/>
 <text x="${narrow ? 28 : 148}" y="${narrow ? 122 : 80}" font-size="${narrow ? 28 : 30}" font-weight="700" fill="${p.ink}">Evernity</text>
-<text x="${narrow ? 28 : 148}" y="${narrow ? 148 : 108}" font-family="${SANS}" font-size="13" fill="${p.accent}">独立思考，明辨是非 · lyxowo.top</text>
+<text x="${narrow ? 28 : 148}" y="${narrow ? 148 : 108}" font-family="${SANS}" font-size="13" fill="${p.accent}">独立思考，明辨是非</text>
 <text x="${narrow ? 28 : 320}" y="${narrow ? 184 : 76}" font-family="${SANS}" font-size="13" fill="${p.muted}">一名普通的开发者，喜欢把想法做成能跑的小东西。</text>
 <text x="${narrow ? 28 : 320}" y="${narrow ? 210 : 108}" font-family="${SANS}" font-size="13" fill="${p.muted}">正在做 QQ 官方机器人 Nocturne，平时折腾网页、Workers 和自动化。</text>
 ${chips}
