@@ -3,7 +3,7 @@
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-narrow-dark.svg">
     <source media="(max-width: 600px)" srcset="assets/hero-narrow-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" alt="Evernity — 独立思考，明辨是非" width="100%">
+    <img src="assets/hero-light.svg" alt="Evernity — 创造无限可能" width="100%">
   </picture>
 </p>
 

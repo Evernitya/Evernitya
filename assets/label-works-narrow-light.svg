@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="520" height="56" viewBox="0 0 520 56" role="img" aria-label="一些作品 · selected work" font-family="Georgia,'Songti SC',STSong,'Noto Serif SC','Noto Serif CJK SC',serif">
-<title>一些作品 · selected work</title><style>@keyframes tw{0%,100%{opacity:.35}50%{opacity:1}}.tw{animation:tw 4.2s ease-in-out infinite}@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(14px)}}.drift{animation:drift 9s ease-in-out infinite}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}@media (prefers-reduced-motion:reduce){.tw,.drift,.rise{animation:none}}</style>
-<rect x="0" y="12" width="3" height="32" fill="#C96F4A"/>
-<text x="18" y="38" font-size="22" font-weight="700" fill="#23211D">一些作品</text>
-<line x1="120" y1="32" x2="520" y2="32" stroke="#E6DFD5" stroke-width="1"/>
+<title>一些作品 · selected work</title><style>@keyframes tw{0%,100%{opacity:.25}50%{opacity:.9}}.tw{animation:tw 4.2s ease-in-out infinite}@keyframes rain{from{transform:translate(0,-90px)}to{transform:translate(-70px,430px)}}.rain{animation:rain 2.1s linear infinite}@keyframes tail{0%,100%{transform:rotate(0deg)}50%{transform:rotate(12deg)}}.tail{transform-box:fill-box;transform-origin:15% 85%;animation:tail 4.2s ease-in-out infinite}@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(12px)}}.drift{animation:drift 10s ease-in-out infinite}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}@media (prefers-reduced-motion:reduce){.tw,.rain,.tail,.drift,.rise{animation:none}}</style>
+<rect x="0" y="12" width="3" height="32" fill="#C98C9F"/>
+<text x="18" y="38" font-size="22" font-weight="700" fill="#4A4049">一些作品</text>
+<line x1="120" y1="32" x2="520" y2="32" stroke="#EFE7EA" stroke-width="1"/>
 </svg>
