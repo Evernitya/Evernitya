@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="350" viewBox="0 0 900 350" role="img" aria-label="Evernity — 独立思考，明辨是非。一个把想法做成小东西的开发者。" font-family="Georgia,'Songti SC',STSong,'Noto Serif SC','Noto Serif CJK SC',serif">
+<title>Evernity — 独立思考，明辨是非。一个把想法做成小东西的开发者。</title><defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3E9DC"/><stop offset="1" stop-color="#FAF8F4"/></linearGradient><linearGradient id="moon" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2D9C7"/><stop offset="1" stop-color="#C96F4A"/></linearGradient></defs><style>@keyframes tw{0%,100%{opacity:.35}50%{opacity:1}}.tw{animation:tw 4.2s ease-in-out infinite}@keyframes drift{0%,100%{transform:translateX(0)}50%{transform:translateX(14px)}}.drift{animation:drift 9s ease-in-out infinite}@keyframes rise{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}.rise{animation:rise .9s cubic-bezier(.2,.7,.2,1) both}@media (prefers-reduced-motion:reduce){.tw,.drift,.rise{animation:none}}</style>
+<rect width="900" height="350" fill="url(#sky)"/>
+<circle cx="441" cy="122" r="0.8" fill="#C96F4A" opacity="0.38"/><circle cx="399" cy="110" r="0.7" fill="#C96F4A" opacity="0.73"/><circle cx="530" cy="89" r="1" fill="#C96F4A" opacity="0.68"/><circle cx="592" cy="17" r="1.3" fill="#C96F4A" opacity="0.38"/><circle cx="605" cy="34" r="1.4" fill="#C96F4A" opacity="0.52"/><circle cx="159" cy="11" r="1.9" fill="#C96F4A" opacity="0.78"/><circle cx="109" cy="96" r="1.9" fill="#C96F4A" opacity="0.35"/><circle cx="377" cy="119" r="1.5" fill="#C96F4A" opacity="0.4"/><circle cx="153" cy="214" r="1.2" fill="#C96F4A" opacity="0.38"/><circle cx="492" cy="72" r="0.8" fill="#C96F4A" opacity="0.68"/>
+<g class="drift"><ellipse cx="600" cy="110" rx="100" ry="7" fill="#23211D" opacity="0.05"/><ellipse cx="800" cy="162" rx="88" ry="6" fill="#23211D" opacity="0.04"/></g>
+<circle cx="720" cy="92" r="64" fill="#C96F4A" opacity="0.14"/>
+<circle cx="720" cy="92" r="46" fill="url(#moon)"/>
+<circle cx="708" cy="84" r="7.36" fill="#C96F4A" opacity="0.25"/>
+<circle cx="734" cy="102" r="4.6000000000000005" fill="#C96F4A" opacity="0.22"/>
+<g class="rise">
+  <rect x="64" y="70" width="26" height="3" fill="#C96F4A"/>
+  <text x="64" y="104" font-family="-apple-system,'PingFang SC','Helvetica Neue',Arial,sans-serif" font-size="12" letter-spacing="3.6" fill="#77716A">DEVELOPER · NIGHT OWL</text>
+  <text x="60" y="150" font-size="82" font-weight="700" letter-spacing="-1.5" fill="#23211D">Evernity</text>
+  <text x="64" y="190" font-size="22" fill="#23211D">独立思考，明辨是非</text>
+  <text x="64" y="222" font-family="-apple-system,'PingFang SC','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#77716A">把想法做成能跑的小东西 · lyxowo.top</text>
+</g>
+<path d="M0 288 C162 252, 288 296, 450 268 S738 240, 900 276 V350 H0 Z" fill="#E8D5C4" opacity="0.75"/>
+<path d="M0 316 C198 288, 360 332, 522 304 S765 296, 900 314 V350 H0 Z" fill="#D9B49B" opacity="0.7"/>
+<path d="M0 340 C225 324, 405 354, 594 334 S792 332, 900 342 V350 H0 Z" fill="#B98263" opacity="0.72"/>
+<circle cx="120" cy="290" r="2" fill="#FAF8F4" opacity="0.6"/><circle cx="150" cy="304" r="1.5" fill="#FAF8F4" opacity="0.5"/>
+</svg>
