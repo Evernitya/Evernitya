@@ -8,14 +8,13 @@
 <circle cx="708" cy="84" r="7.36" fill="#C96F4A" opacity="0.25"/>
 <circle cx="734" cy="102" r="4.6000000000000005" fill="#C96F4A" opacity="0.22"/>
 <g class="rise">
-  <rect x="64" y="70" width="26" height="3" fill="#C96F4A"/>
-  <text x="64" y="104" font-family="-apple-system,'PingFang SC','Helvetica Neue',Arial,sans-serif" font-size="12" letter-spacing="3.6" fill="#77716A">DEVELOPER · NIGHT OWL</text>
-  <text x="60" y="150" font-size="82" font-weight="700" letter-spacing="-1.5" fill="#23211D">Evernity</text>
-  <text x="64" y="190" font-size="22" fill="#23211D">独立思考，明辨是非</text>
-  <text x="64" y="222" font-family="-apple-system,'PingFang SC','Helvetica Neue',Arial,sans-serif" font-size="13.5" fill="#77716A">把想法做成能跑的小东西 · lyxowo.top</text>
+  <rect x="64" y="70" width="28" height="3" fill="#C96F4A"/>
+  <text x="60" y="154" font-size="82" font-weight="700" letter-spacing="-1.5" fill="#23211D">Evernity</text>
+  <text x="64" y="196" font-size="22" fill="#23211D">独立思考，明辨是非</text>
+  <text x="64" y="226" font-family="-apple-system,'PingFang SC','Helvetica Neue',Arial,sans-serif" font-size="14" fill="#77716A">把想法做成能跑的小东西 · lyxowo.top</text>
 </g>
-<path d="M0 288 C162 252, 288 296, 450 268 S738 240, 900 276 V350 H0 Z" fill="#E8D5C4" opacity="0.75"/>
-<path d="M0 316 C198 288, 360 332, 522 304 S765 296, 900 314 V350 H0 Z" fill="#D9B49B" opacity="0.7"/>
-<path d="M0 340 C225 324, 405 354, 594 334 S792 332, 900 342 V350 H0 Z" fill="#B98263" opacity="0.72"/>
-<circle cx="120" cy="290" r="2" fill="#FAF8F4" opacity="0.6"/><circle cx="150" cy="304" r="1.5" fill="#FAF8F4" opacity="0.5"/>
+<path d="M0 292 C162 256, 288 300, 450 272 S738 244, 900 280 V350 H0 Z" fill="#E8D5C4" opacity="0.75"/>
+<path d="M0 320 C198 292, 360 336, 522 308 S765 300, 900 318 V350 H0 Z" fill="#D9B49B" opacity="0.7"/>
+<path d="M0 344 C225 328, 405 358, 594 338 S792 336, 900 346 V350 H0 Z" fill="#B98263" opacity="0.72"/>
+<circle cx="120" cy="294" r="2" fill="#FAF8F4" opacity="0.6"/><circle cx="150" cy="308" r="1.5" fill="#FAF8F4" opacity="0.5"/>
 </svg>
