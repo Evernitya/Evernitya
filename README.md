@@ -71,14 +71,19 @@
   </picture>
 </p>
 
-## 立绘
+## 工具箱
 
-<table>
-  <tr>
-    <td align="center" width="50%"><img src="assets/sakura.webp" width="100%" alt="樱花树下的金发少女插画"></td>
-    <td align="center" width="50%"><img src="assets/portrait-white.webp" width="100%" alt="白色长发少女插画"></td>
-  </tr>
-</table>
+**语言**
+
+![JavaScript](https://img.shields.io/badge/-JavaScript-E27D9E?style=flat-square&logo=javascript&logoColor=white) ![Node.js](https://img.shields.io/badge/-Node.js-E27D9E?style=flat-square&logo=nodedotjs&logoColor=white) ![Python](https://img.shields.io/badge/-Python-E27D9E?style=flat-square&logo=python&logoColor=white) ![Lua](https://img.shields.io/badge/-Lua-E27D9E?style=flat-square&logo=lua&logoColor=white)
+
+**平台**
+
+![Cloudflare Workers](https://img.shields.io/badge/-Cloudflare%20Workers-8FA9CE?style=flat-square&logo=cloudflareworkers&logoColor=white) ![D1 / SQLite](https://img.shields.io/badge/-D1%20%2F%20SQLite-8FA9CE?style=flat-square&logo=sqlite&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-8FA9CE?style=flat-square&logo=githubactions&logoColor=white) ![Android](https://img.shields.io/badge/-Android-8FA9CE?style=flat-square&logo=android&logoColor=white)
+
+**工具**
+
+![Git](https://img.shields.io/badge/-Git-C98BA9?style=flat-square&logo=git&logoColor=white) ![Termux](https://img.shields.io/badge/-Termux-C98BA9?style=flat-square&logo=termux&logoColor=white) ![adb](https://img.shields.io/badge/-adb-C98BA9?style=flat-square&logo=android&logoColor=white)
 
 ---
 
@@ -86,6 +91,6 @@
   <sub>
     <a href="https://github.com/Evernitya?tab=repositories">repos</a> ·
     <a href="https://github.com/Evernitya/nocturne">nocturne</a><br>
-    illustrations by <a href="https://twitter.com/morumoru_x">もる໒</a> · <a href="https://twitter.com/now_os_">now_os_</a> · <a href="https://twitter.com/eo205_">이오</a> via <a href="https://nekos.best">nekos.best</a>
+    illustration by <a href="https://twitter.com/morumoru_x">もる໒</a> via <a href="https://nekos.best">nekos.best</a>
   </sub>
 </p>
