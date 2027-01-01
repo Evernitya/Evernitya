@@ -11,7 +11,7 @@
       </p>
     </td>
     <td align="right" width="34%">
-      <img src="assets/portrait-pink.webp" width="100%" alt="粉色短发少女插画">
+      <img src="assets/portrait.webp" width="100%" alt="甘城なつき笔下的猫耳少女插画">
     </td>
   </tr>
 </table>
@@ -91,6 +91,6 @@
   <sub>
     <a href="https://github.com/Evernitya?tab=repositories">repos</a> ·
     <a href="https://github.com/Evernitya/nocturne">nocturne</a><br>
-    illustration by <a href="https://twitter.com/morumoru_x">もる໒</a> via <a href="https://nekos.best">nekos.best</a>
+    illustration by <a href="https://x.com/amsrntk3">甘城なつき / Nachoneko</a>
   </sub>
 </p>
