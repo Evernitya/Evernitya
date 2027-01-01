@@ -4,10 +4,10 @@
       <h1>Evernity</h1>
       <p><em>创造无限可能。</em></p>
       <p>一名普通的开发者，喜欢把想法做成能跑的小东西。<br>
-      正在做 QQ 官方机器人 <a href="https://github.com/Evernitya/nocturne"><strong>Nocturne</strong></a>，平时折腾网页、Cloudflare Workers 和自动化脚本。</p>
+      正在做 QQ 官方机器人 <a href="https://github.com/EvernityStudio/nocturne"><strong>Nocturne</strong></a>，平时折腾网页、Cloudflare Workers 和自动化脚本。</p>
       <p>
         <a href="https://github.com/Evernitya?tab=repositories">repos</a> ·
-        <a href="https://github.com/Evernitya/nocturne">nocturne</a>
+        <a href="https://github.com/EvernityStudio/nocturne">nocturne</a>
       </p>
     </td>
     <td align="right" width="34%">
@@ -20,9 +20,9 @@
 
 ## 作品
 
-- **[Nocturne](https://github.com/Evernitya/nocturne)** · 薇丝珀 — QQ 官方机器人。像真实群友一样说话，能看图、发语音、搜索和记人。`Cloudflare Workers` `D1` `Gemini`
-- **[tank-arena](https://github.com/Evernitya/tank-arena)** · 弹壳回廊 — AI 坦克对战沙盒，支持混战、组队和本地脚本存档。`JavaScript` `Canvas` `Web Worker`
-- **[Rb-Script](https://github.com/Evernitya/Rb-Script)** — Roblox 云端脚本仓库，写点玩具，也修点东西。`Luau` `Roblox`
+- **[Nocturne](https://github.com/EvernityStudio/nocturne)** · 薇丝珀 — QQ 官方机器人。像真实群友一样说话，能看图、发语音、搜索和记人。`Cloudflare Workers` `D1` `Gemini`
+- **[tank-arena](https://github.com/EvernityStudio/tank-arena)** · 弹壳回廊 — AI 坦克对战沙盒，支持混战、组队和本地脚本存档。`JavaScript` `Canvas` `Web Worker`
+- **[Rb-Script](https://github.com/EvernityStudio/Rb-Script)** — Roblox 云端脚本仓库，写点玩具，也修点东西。`Luau` `Roblox`
 
 ## 开源足迹
 
@@ -38,24 +38,24 @@
   </thead>
   <tbody>
     <tr>
-      <td align="center"><a href="https://github.com/Evernitya/nocturne"><strong>nocturne</strong></a></td>
-      <td align="center"><a href="https://github.com/Evernitya/nocturne/stargazers"><img src="https://img.shields.io/github/stars/Evernitya/nocturne?style=flat-square&amp;label=%E2%98%85&amp;color=D9A05B" alt="Stars"></a></td>
-      <td align="center"><a href="https://github.com/Evernitya/nocturne/commits/HEAD/"><img src="https://img.shields.io/badge/commits-15-8FA9CE?style=flat-square" alt="15 commits"></a></td>
-      <td align="center"><a href="https://github.com/Evernitya/nocturne/pulls?q=is%3Apr+author%3AEvernitya"><img src="https://img.shields.io/badge/PRs-1-C98BA9?style=flat-square" alt="1 PR"></a></td>
+      <td align="center"><a href="https://github.com/EvernityStudio/nocturne"><strong>nocturne</strong></a></td>
+      <td align="center"><a href="https://github.com/EvernityStudio/nocturne/stargazers"><img src="https://img.shields.io/github/stars/EvernityStudio/nocturne?style=flat-square&amp;label=%E2%98%85&amp;color=D9A05B" alt="Stars"></a></td>
+      <td align="center"><a href="https://github.com/EvernityStudio/nocturne/commits/HEAD/"><img src="https://img.shields.io/badge/commits-15-8FA9CE?style=flat-square" alt="15 commits"></a></td>
+      <td align="center"><a href="https://github.com/EvernityStudio/nocturne/pulls?q=is%3Apr+author%3AEvernitya"><img src="https://img.shields.io/badge/PRs-1-C98BA9?style=flat-square" alt="1 PR"></a></td>
       <td align="center">QQ 官方机器人 · 薇丝珀</td>
     </tr>
     <tr>
-      <td align="center"><a href="https://github.com/Evernitya/tank-arena"><strong>tank-arena</strong></a></td>
-      <td align="center"><a href="https://github.com/Evernitya/tank-arena/stargazers"><img src="https://img.shields.io/github/stars/Evernitya/tank-arena?style=flat-square&amp;label=%E2%98%85&amp;color=D9A05B" alt="Stars"></a></td>
-      <td align="center"><a href="https://github.com/Evernitya/tank-arena/commits/HEAD/"><img src="https://img.shields.io/badge/commits-1-8FA9CE?style=flat-square" alt="1 commit"></a></td>
-      <td align="center"><a href="https://github.com/Evernitya/tank-arena/pulls?q=is%3Apr+author%3AEvernitya"><img src="https://img.shields.io/badge/PRs-0-C98BA9?style=flat-square" alt="0 PRs"></a></td>
+      <td align="center"><a href="https://github.com/EvernityStudio/tank-arena"><strong>tank-arena</strong></a></td>
+      <td align="center"><a href="https://github.com/EvernityStudio/tank-arena/stargazers"><img src="https://img.shields.io/github/stars/EvernityStudio/tank-arena?style=flat-square&amp;label=%E2%98%85&amp;color=D9A05B" alt="Stars"></a></td>
+      <td align="center"><a href="https://github.com/EvernityStudio/tank-arena/commits/HEAD/"><img src="https://img.shields.io/badge/commits-1-8FA9CE?style=flat-square" alt="1 commit"></a></td>
+      <td align="center"><a href="https://github.com/EvernityStudio/tank-arena/pulls?q=is%3Apr+author%3AEvernitya"><img src="https://img.shields.io/badge/PRs-0-C98BA9?style=flat-square" alt="0 PRs"></a></td>
       <td align="center">弹壳回廊 · AI 坦克对战沙盒</td>
     </tr>
     <tr>
-      <td align="center"><a href="https://github.com/Evernitya/Rb-Script"><strong>Rb-Script</strong></a></td>
-      <td align="center"><a href="https://github.com/Evernitya/Rb-Script/stargazers"><img src="https://img.shields.io/github/stars/Evernitya/Rb-Script?style=flat-square&amp;label=%E2%98%85&amp;color=D9A05B" alt="Stars"></a></td>
-      <td align="center"><a href="https://github.com/Evernitya/Rb-Script/commits/HEAD/"><img src="https://img.shields.io/badge/commits-7-8FA9CE?style=flat-square" alt="7 commits"></a></td>
-      <td align="center"><a href="https://github.com/Evernitya/Rb-Script/pulls?q=is%3Apr+author%3AEvernitya"><img src="https://img.shields.io/badge/PRs-0-C98BA9?style=flat-square" alt="0 PRs"></a></td>
+      <td align="center"><a href="https://github.com/EvernityStudio/Rb-Script"><strong>Rb-Script</strong></a></td>
+      <td align="center"><a href="https://github.com/EvernityStudio/Rb-Script/stargazers"><img src="https://img.shields.io/github/stars/EvernityStudio/Rb-Script?style=flat-square&amp;label=%E2%98%85&amp;color=D9A05B" alt="Stars"></a></td>
+      <td align="center"><a href="https://github.com/EvernityStudio/Rb-Script/commits/HEAD/"><img src="https://img.shields.io/badge/commits-7-8FA9CE?style=flat-square" alt="7 commits"></a></td>
+      <td align="center"><a href="https://github.com/EvernityStudio/Rb-Script/pulls?q=is%3Apr+author%3AEvernitya"><img src="https://img.shields.io/badge/PRs-0-C98BA9?style=flat-square" alt="0 PRs"></a></td>
       <td align="center">Roblox 云端脚本仓库</td>
     </tr>
   </tbody>
@@ -90,7 +90,7 @@
 <p align="center">
   <sub>
     <a href="https://github.com/Evernitya?tab=repositories">repos</a> ·
-    <a href="https://github.com/Evernitya/nocturne">nocturne</a><br>
+    <a href="https://github.com/EvernityStudio/nocturne">nocturne</a><br>
     illustration by <a href="https://x.com/amsrntk3">甘城なつき / Nachoneko</a>
   </sub>
 </p>
