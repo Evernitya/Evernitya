@@ -1,59 +1,30 @@
-<p>
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/hero-narrow-dark.svg?v=7">
-    <source media="(max-width: 600px)" srcset="assets/hero-narrow-light.svg?v=7">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg?v=7">
-    <img src="assets/hero-light.svg?v=7" alt="Evernity — 创造无限可能" width="100%">
-  </picture>
-</p>
+<table>
+  <tr>
+    <td valign="middle">
+      <h1>Evernity</h1>
+      <p><em>创造无限可能。</em></p>
+      <p>一名普通的开发者，喜欢把想法做成能跑的小东西。<br>
+      正在做 QQ 官方机器人 <a href="https://github.com/Evernitya/nocturne"><strong>Nocturne</strong></a>，平时折腾网页、Cloudflare Workers 和自动化脚本。</p>
+      <p>
+        <a href="https://github.com/Evernitya?tab=repositories">repos</a> ·
+        <a href="https://github.com/Evernitya/nocturne">nocturne</a>
+      </p>
+    </td>
+    <td align="right" width="34%">
+      <img src="assets/portrait-pink.webp" width="100%" alt="粉色短发少女插画">
+    </td>
+  </tr>
+</table>
 
-<p>
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/label-works-narrow-dark.svg?v=7">
-    <source media="(max-width: 600px)" srcset="assets/label-works-narrow-light.svg?v=7">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/label-works-dark.svg?v=7">
-    <img src="assets/label-works-light.svg?v=7" alt="一些作品 · selected work" width="100%">
-  </picture>
-  <a href="https://github.com/Evernitya/nocturne"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-nocturne-narrow-dark.svg?v=7">
-    <source media="(max-width: 600px)" srcset="assets/work-nocturne-narrow-light.svg?v=7">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/work-nocturne-dark.svg?v=7">
-    <img src="assets/work-nocturne-light.svg?v=7" alt="Nocturne — 薇丝珀，QQ 官方机器人" width="100%">
-  </picture></a>
-  <a href="https://github.com/Evernitya/tank-arena"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-tank-arena-narrow-dark.svg?v=7">
-    <source media="(max-width: 600px)" srcset="assets/work-tank-arena-narrow-light.svg?v=7">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/work-tank-arena-dark.svg?v=7">
-    <img src="assets/work-tank-arena-light.svg?v=7" alt="tank-arena — 弹壳回廊，AI 坦克对战沙盒" width="100%">
-  </picture></a>
-  <a href="https://github.com/Evernitya/love-site"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-love-site-narrow-dark.svg?v=7">
-    <source media="(max-width: 600px)" srcset="assets/work-love-site-narrow-light.svg?v=7">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/work-love-site-dark.svg?v=7">
-    <img src="assets/work-love-site-light.svg?v=7" alt="love-site — 恋爱日记站点与提醒服务" width="100%">
-  </picture></a>
-  <a href="https://github.com/Evernitya/Rb-Script"><picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/work-rb-script-narrow-dark.svg?v=7">
-    <source media="(max-width: 600px)" srcset="assets/work-rb-script-narrow-light.svg?v=7">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/work-rb-script-dark.svg?v=7">
-    <img src="assets/work-rb-script-light.svg?v=7" alt="Rb-Script — Roblox 云端脚本仓库" width="100%">
-  </picture></a>
-</p>
+---
 
-<p>
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/label-os-narrow-dark.svg?v=1">
-    <source media="(max-width: 600px)" srcset="assets/label-os-narrow-light.svg?v=1">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/label-os-dark.svg?v=1">
-    <img src="assets/label-os-light.svg?v=1" alt="开源足迹 · open source" width="100%">
-  </picture>
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/mascot-narrow-dark.svg?v=1">
-    <source media="(max-width: 600px)" srcset="assets/mascot-narrow-light.svg?v=1">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/mascot-dark.svg?v=1">
-    <img src="assets/mascot-light.svg?v=1" alt="雨夜里的看板娘：撑伞的粉发少女与雨滴小精灵" width="100%">
-  </picture>
-</p>
+## 作品
+
+- **[Nocturne](https://github.com/Evernitya/nocturne)** · 薇丝珀 — QQ 官方机器人。像真实群友一样说话，能看图、发语音、搜索和记人。`Cloudflare Workers` `D1` `Gemini`
+- **[tank-arena](https://github.com/Evernitya/tank-arena)** · 弹壳回廊 — AI 坦克对战沙盒，支持混战、组队和本地脚本存档。`JavaScript` `Canvas` `Web Worker`
+- **[Rb-Script](https://github.com/Evernitya/Rb-Script)** — Roblox 云端脚本仓库，写点玩具，也修点东西。`Luau` `Roblox`
+
+## 开源足迹
 
 <table align="center">
   <thead>
@@ -87,57 +58,34 @@
       <td align="center"><a href="https://github.com/Evernitya/Rb-Script/pulls?q=is%3Apr+author%3AEvernitya"><img src="https://img.shields.io/badge/PRs-0-C98BA9?style=flat-square" alt="0 PRs"></a></td>
       <td align="center">Roblox 云端脚本仓库</td>
     </tr>
-    <tr>
-      <td align="center"><a href="https://github.com/Evernitya/Evernitya"><strong>Evernitya</strong></a></td>
-      <td align="center"><a href="https://github.com/Evernitya/Evernitya/stargazers"><img src="https://img.shields.io/github/stars/Evernitya/Evernitya?style=flat-square&amp;label=%E2%98%85&amp;color=D9A05B" alt="Stars"></a></td>
-      <td align="center"><a href="https://github.com/Evernitya/Evernitya/commits/HEAD/"><img src="https://img.shields.io/badge/commits-13-8FA9CE?style=flat-square" alt="13 commits"></a></td>
-      <td align="center"><a href="https://github.com/Evernitya/Evernitya/pulls?q=is%3Apr+author%3AEvernitya"><img src="https://img.shields.io/badge/PRs-1-C98BA9?style=flat-square" alt="1 PR"></a></td>
-      <td align="center">个人主页 · 粉调雨夜图卡</td>
-    </tr>
   </tbody>
 </table>
 
-<p>
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/label-snake-narrow-dark.svg?v=7">
-    <source media="(max-width: 600px)" srcset="assets/label-snake-narrow-light.svg?v=7">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/label-snake-dark.svg?v=7">
-    <img src="assets/label-snake-light.svg?v=7" alt="贡献足迹 · contributions" width="100%">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Evernitya/Evernitya/output/snake-dark.svg?v=3">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Evernitya/Evernitya/output/snake-light.svg?v=3">
-    <img src="https://raw.githubusercontent.com/Evernitya/Evernitya/output/snake-light.svg?v=3" alt="GitHub 贡献蛇形图" width="100%">
-  </picture>
-</p>
+## 贡献
 
 <p>
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/label-about-narrow-dark.svg?v=7">
-    <source media="(max-width: 600px)" srcset="assets/label-about-narrow-light.svg?v=7">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/label-about-dark.svg?v=7">
-    <img src="assets/label-about-light.svg?v=7" alt="关于我 · about" width="100%">
-  </picture>
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/about-narrow-dark.svg?v=7">
-    <source media="(max-width: 600px)" srcset="assets/about-narrow-light.svg?v=7">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/about-dark.svg?v=7">
-    <img src="assets/about-light.svg?v=7" alt="关于 Evernity" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Evernitya/Evernitya/output/snake-dark.svg?v=4">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Evernitya/Evernitya/output/snake-light.svg?v=4">
+    <img src="https://raw.githubusercontent.com/Evernitya/Evernitya/output/snake-light.svg?v=4" alt="GitHub 贡献蛇形图" width="100%">
   </picture>
 </p>
+
+## 立绘
+
+<table>
+  <tr>
+    <td align="center" width="50%"><img src="assets/sakura.webp" width="100%" alt="樱花树下的金发少女插画"></td>
+    <td align="center" width="50%"><img src="assets/portrait-white.webp" width="100%" alt="白色长发少女插画"></td>
+  </tr>
+</table>
+
+---
 
 <p align="center">
-  <samp>
+  <sub>
     <a href="https://github.com/Evernitya?tab=repositories">repos</a> ·
-    <a href="https://github.com/Evernitya/nocturne">nocturne</a>
-  </samp>
-</p>
-
-<p>
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/footer-narrow-dark.svg?v=7">
-    <source media="(max-width: 600px)" srcset="assets/footer-narrow-light.svg?v=7">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg?v=7">
-    <img src="assets/footer-light.svg?v=7" alt="夜色正好，先写点东西。 — Evernity" width="100%">
-  </picture>
+    <a href="https://github.com/Evernitya/nocturne">nocturne</a><br>
+    illustrations by <a href="https://twitter.com/morumoru_x">もる໒</a> · <a href="https://twitter.com/now_os_">now_os_</a> · <a href="https://twitter.com/eo205_">이오</a> via <a href="https://nekos.best">nekos.best</a>
+  </sub>
 </p>
