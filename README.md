@@ -71,7 +71,6 @@
 
 <p align="center">
   <samp>
-    blog</a> ·
     <a href="https://github.com/Evernitya?tab=repositories">repos</a> ·
     <a href="https://github.com/Evernitya/nocturne">nocturne</a>
   </samp>
