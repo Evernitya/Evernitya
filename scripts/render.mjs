@@ -189,12 +189,154 @@ ${rain(t, W, H, 31, narrow ? 14 : 22)}
 </svg>`;
 }
 
+// 立绘配色（粉调雨夜主题）
+const CH = {
+  light: {
+    hair: '#6A4A5F', hairHi: '#A57B93', hairSh: '#553A4D', skin: '#FFE9DF', blush: '#F5A7BB',
+    iris: '#8A5A78', pupil: '#4A3144', coat: '#FFFFFF', coatSh: '#F2DCE6', scarf: '#F2A0BC',
+    scarfSh: '#D77FA0', boots: '#C98BA9', bootsHi: '#E7B5C9', umbrella: '#FFE1EC',
+    umbrellaRib: '#E27D9E', shaft: '#8A7282', outline: '#453842', drop: '#C9DCF2', star: '#F2C879',
+  },
+  dark: {
+    hair: '#E7BFD4', hairHi: '#FFE6F0', hairSh: '#C694AE', skin: '#FFE8DE', blush: '#F28FAE',
+    iris: '#F2A0BC', pupil: '#5E3A55', coat: '#3B2A47', coatSh: '#30223B', scarf: '#F2A0BC',
+    scarfSh: '#D77FA0', boots: '#C98BA9', bootsHi: '#E7B5C9', umbrella: '#553E68',
+    umbrellaRib: '#F2A0BC', shaft: '#BEA5B4', outline: '#1B1520', drop: '#A9BDD9', star: '#F2C879',
+  },
+};
+
+function starPts(cx, cy, r, inner = 0.46) {
+  const pts = [];
+  for (let i = 0; i < 10; i++) {
+    const a = -Math.PI / 2 + (i * Math.PI) / 5;
+    const rr = i % 2 ? r * inner : r;
+    pts.push(`${(cx + Math.cos(a) * rr).toFixed(2)},${(cy + Math.sin(a) * rr).toFixed(2)}`);
+  }
+  return pts.join(' ');
+}
+
+const spark = (x, y, r, fill, op = 0.8) =>
+  `<path d="M${x} ${y - r} Q${x} ${y} ${x + r} ${y} Q${x} ${y} ${x} ${y + r} Q${x} ${y} ${x - r} ${y} Q${x} ${y} ${x} ${y - r}Z" fill="${fill}" opacity="${op}"/>`;
+
+// Q 版看板娘：撑伞少女 + 雨滴小精灵
+function chibi(t, cx, cy, s) {
+  const c = CH[t], o = c.outline;
+  const eye = (ex) => `
+    <ellipse cx="${ex}" cy="-162" rx="11.5" ry="14" fill="#FFFFFF" stroke="${o}" stroke-width="1.4"/>
+    <ellipse cx="${ex}" cy="-161" rx="9" ry="11.5" fill="${c.iris}"/>
+    <ellipse cx="${ex}" cy="-156" rx="6" ry="4.4" fill="#FFFFFF" opacity="0.3"/>
+    <ellipse cx="${ex}" cy="-160" rx="4.2" ry="6.6" fill="${c.pupil}"/>
+    <circle cx="${ex - 3.6}" cy="-167" r="3.4" fill="#FFFFFF"/>
+    <circle cx="${ex + 4}" cy="-156.5" r="1.7" fill="#FFFFFF" opacity="0.9"/>
+    <path d="M${ex - 12} -168 Q${ex} -181 ${ex + 12} -168" fill="none" stroke="${o}" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M${ex + (ex > 0 ? 11 : -11)} -171 L${ex + (ex > 0 ? 15.5 : -15.5)} -174" fill="none" stroke="${o}" stroke-width="1.8" stroke-linecap="round"/>`;
+  return `<g transform="translate(${cx},${cy}) scale(${s})">
+  <ellipse cx="0" cy="1" rx="66" ry="10" fill="${P[t].ripple}" opacity="0.32"/>
+  <path d="M-58 -184 C-74 -160 -78 -122 -66 -92 C-56 -100 -48 -90 -38 -96 C-26 -88 -12 -94 0 -88 C12 -94 26 -88 38 -96 C48 -90 56 -100 66 -92 C78 -122 74 -160 58 -184 Z" fill="${c.hair}" stroke="${o}" stroke-width="1.7" stroke-linejoin="round"/>
+  <rect x="-36" y="-62" width="28" height="60" rx="12" fill="${c.boots}" stroke="${o}" stroke-width="1.7"/>
+  <rect x="8" y="-62" width="28" height="60" rx="12" fill="${c.boots}" stroke="${o}" stroke-width="1.7"/>
+  <rect x="-33" y="-60" width="22" height="11" rx="5.5" fill="${c.bootsHi}" opacity="0.75"/>
+  <rect x="11" y="-60" width="22" height="11" rx="5.5" fill="${c.bootsHi}" opacity="0.75"/>
+  <ellipse cx="-24" cy="-10" rx="6" ry="3" fill="#FFFFFF" opacity="0.35"/>
+  <ellipse cx="20" cy="-10" rx="6" ry="3" fill="#FFFFFF" opacity="0.35"/>
+  <path d="M-30 -122 C-36 -106 -52 -78 -64 -56 Q0 -46 64 -56 C52 -78 36 -106 30 -122 Z" fill="${c.coat}" stroke="${o}" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M8 -120 C18 -100 24 -76 28 -52 Q46 -53 64 -56 C52 -78 36 -106 30 -122 Z" fill="${c.coatSh}" opacity="0.7"/>
+  <path d="M-64 -56 Q0 -46 64 -56" fill="none" stroke="${c.scarf}" stroke-width="3" opacity="0.85"/>
+  <circle cx="0" cy="-103" r="3" fill="${P[t].accent}" stroke="${o}" stroke-width="0.9"/>
+  <circle cx="0" cy="-87" r="3" fill="${P[t].accent}" stroke="${o}" stroke-width="0.9"/>
+  <circle cx="0" cy="-71" r="3" fill="${P[t].accent}" stroke="${o}" stroke-width="0.9"/>
+  <path d="M-34 -118 C-50 -114 -60 -98 -58 -82 L-44 -80 C-44 -94 -38 -106 -26 -112 Z" fill="${c.coat}" stroke="${o}" stroke-width="1.7" stroke-linejoin="round"/>
+  <circle cx="-52" cy="-76" r="8.5" fill="${c.skin}" stroke="${o}" stroke-width="1.5"/>
+  <path d="M-20 -126 C-42 -122 -56 -106 -62 -92 L-46 -88 C-42 -102 -32 -114 -14 -120 Z" fill="${c.scarf}" stroke="${o}" stroke-width="1.6" stroke-linejoin="round"/>
+  <ellipse cx="0" cy="-126" rx="38" ry="12" fill="${c.scarf}" stroke="${o}" stroke-width="1.6"/>
+  <path d="M-22 -128 Q0 -121 22 -128" fill="none" stroke="${c.scarfSh}" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="18" y1="-250" x2="18" y2="-96" stroke="${c.shaft}" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="M18 -98 q0 10 8 9" fill="none" stroke="${c.shaft}" stroke-width="3.2" stroke-linecap="round"/>
+  <circle cx="-56" cy="-168" r="10" fill="${c.skin}" stroke="${o}" stroke-width="1.5"/>
+  <circle cx="56" cy="-168" r="10" fill="${c.skin}" stroke="${o}" stroke-width="1.5"/>
+  <ellipse cx="0" cy="-168" rx="56" ry="52" fill="${c.skin}" stroke="${o}" stroke-width="1.8"/>
+  <path d="M-56 -196 C-70 -168 -68 -132 -54 -108 C-48 -114 -46 -128 -50 -148 C-52 -164 -48 -180 -42 -192 Z" fill="${c.hair}" stroke="${o}" stroke-width="1.6" stroke-linejoin="round"/>
+  <path d="M56 -196 C70 -168 68 -132 54 -108 C48 -114 46 -128 50 -148 C52 -164 48 -180 42 -192 Z" fill="${c.hair}" stroke="${o}" stroke-width="1.6" stroke-linejoin="round"/>
+  ${eye(-22)}
+  ${eye(22)}
+  <ellipse cx="-37" cy="-148" rx="8.5" ry="4.5" fill="${c.blush}" opacity="0.55"/>
+  <ellipse cx="37" cy="-148" rx="8.5" ry="4.5" fill="${c.blush}" opacity="0.55"/>
+  <path d="M-6 -145 Q0 -134 6 -145 Z" fill="${c.scarf}" stroke="${o}" stroke-width="1.4" stroke-linejoin="round"/>
+  <path d="M-56 -176 C-62 -210 -36 -228 0 -228 C36 -228 62 -210 56 -176 C52 -190 46 -198 40 -186 C36 -200 26 -204 20 -188 C14 -202 4 -204 -2 -188 C-8 -200 -18 -204 -24 -188 C-30 -200 -40 -198 -44 -184 C-48 -194 -54 -190 -56 -176 Z" fill="${c.hair}" stroke="${o}" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M-36 -208 Q-12 -220 16 -212" fill="none" stroke="${c.hairHi}" stroke-width="4.5" stroke-linecap="round" opacity="0.75"/>
+  <polygon points="${starPts(39, -201, 8.5)}" fill="${c.star}" stroke="${o}" stroke-width="1.1" stroke-linejoin="round"/>
+  <circle cx="36.5" cy="-203.5" r="1.6" fill="#FFFFFF" opacity="0.85"/>
+  <path d="M30 -122 C44 -119 47 -108 35 -102 C27 -98 19 -100 14 -105 L24 -115 Z" fill="${c.coat}" stroke="${o}" stroke-width="1.7" stroke-linejoin="round"/>
+  <circle cx="17" cy="-101" r="8" fill="${c.skin}" stroke="${o}" stroke-width="1.5"/>
+  <g transform="translate(18,-252)">
+    <path d="M-88 0 C-88 -54 -50 -92 0 -92 C50 -92 88 -54 88 0 Q74 12 59 0 Q44 13 29 0 Q15 13 0 0 Q-15 13 -29 0 Q-44 13 -59 0 Q-74 12 -88 0 Z" fill="${c.umbrella}" stroke="${o}" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M0 -92 L-59 0 M0 -92 L-29 0 M0 -92 L29 0 M0 -92 L59 0" fill="none" stroke="${c.umbrellaRib}" stroke-width="1.2" opacity="0.6"/>
+    <path d="M-60 -62 Q-36 -82 -4 -86" fill="none" stroke="#FFFFFF" stroke-width="3.4" stroke-linecap="round" opacity="0.55"/>
+    <line x1="0" y1="-92" x2="0" y2="-104" stroke="${o}" stroke-width="2.6" stroke-linecap="round"/>
+    <polygon points="${starPts(0, -113, 8)}" fill="${c.star}" stroke="${o}" stroke-width="1.1" stroke-linejoin="round"/>
+    <circle cx="-59" cy="2" r="3" fill="${P[t].accent}" stroke="${o}" stroke-width="0.9"/>
+    <circle cx="59" cy="2" r="3" fill="${P[t].accent}" stroke="${o}" stroke-width="0.9"/>
+  </g>
+  <g transform="translate(86,-28)">
+    <path d="M0 -22 C5 -12 15 -8 15 0 C15 8 8 13 0 13 C-8 13 -15 8 -15 0 C-15 -8 -5 -12 0 -22 Z" fill="${c.drop}" stroke="${o}" stroke-width="1.5" stroke-linejoin="round"/>
+    <path d="M-8 -5 Q-5 -10 -1 -9" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" opacity="0.75"/>
+    <circle cx="-5" cy="-1" r="1.8" fill="${o}"/><circle cx="5" cy="-1" r="1.8" fill="${o}"/>
+    <path d="M-2.5 3.5 Q0 6 2.5 3.5" fill="none" stroke="${o}" stroke-width="1.3" stroke-linecap="round"/>
+    <ellipse cx="-8.5" cy="3" rx="2.4" ry="1.4" fill="${c.blush}" opacity="0.7"/>
+    <ellipse cx="8.5" cy="3" rx="2.4" ry="1.4" fill="${c.blush}" opacity="0.7"/>
+  </g>
+</g>`;
+}
+
+function mascot(t, narrow) {
+  const p = P[t];
+  const W = narrow ? 520 : 900, H = narrow ? 420 : 420;
+  const cid = `clip-${narrow ? 'n' : 'w'}-${t}`;
+  const cx = narrow ? 132 : 250, cy = narrow ? 388 : 390, s = narrow ? 0.86 : 0.97;
+  const hillsY = narrow ? 318 : 322;
+  const bx = narrow ? 242 : 432, bw = narrow ? 254 : 408, by = narrow ? 96 : 112, bh = narrow ? 122 : 136;
+  const mcx = bx + bw / 2;
+  const moonX = narrow ? 462 : 812, moonY = narrow ? 52 : 66, moonR = narrow ? 24 : 34;
+  const a11y = '雨夜里的看板娘：撑伞的粉发少女和一滴雨滴小精灵，气泡里写着「雨声里写下的，都算数。」';
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(a11y)}" font-family="${SERIF}">
+<title>${esc(a11y)}</title>${defs(t)}${css}
+<defs><clipPath id="${cid}"><rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16"/></clipPath></defs>
+<g clip-path="url(#${cid})">
+<rect width="${W}" height="${H}" fill="url(#sky)"/>
+${stars(t, W, H, 17)}
+<circle cx="${moonX}" cy="${moonY}" r="${moonR + 9}" fill="#FFFFFF" opacity="${t === 'dark' ? 0.05 : 0.45}"/>
+<circle cx="${moonX}" cy="${moonY}" r="${moonR}" fill="url(#moon)"/>
+<circle cx="${moonX - 9}" cy="${moonY - 5}" r="${moonR * 0.16}" fill="${p.accent}" opacity="0.22"/>
+${rain(t, W, H, 29, narrow ? 18 : 28)}
+<path d="M0 ${hillsY + 20} C${W * 0.18} ${hillsY - 8}, ${W * 0.32} ${hillsY + 26}, ${W * 0.5} ${hillsY + 4} S${W * 0.82} ${hillsY - 18}, ${W} ${hillsY + 10} V${H} H0 Z" fill="${p.hill1}" opacity="0.95"/>
+<path d="M0 ${hillsY + 48} C${W * 0.22} ${hillsY + 22}, ${W * 0.4} ${hillsY + 62}, ${W * 0.58} ${hillsY + 38} S${W * 0.85} ${hillsY + 30}, ${W} ${hillsY + 46} V${H} H0 Z" fill="${p.hill2}" opacity="0.86"/>
+<path d="M0 ${hillsY + 70} C${W * 0.25} ${hillsY + 56}, ${W * 0.45} ${hillsY + 84}, ${W * 0.66} ${hillsY + 66} S${W * 0.88} ${hillsY + 64}, ${W} ${hillsY + 72} V${H} H0 Z" fill="${p.hill3}" opacity="0.82"/>
+${ripples(t, cx + 4, cy - 1)}
+${chibi(t, cx, cy, s)}
+${spark(narrow ? 62 : 126, narrow ? 124 : 148, narrow ? 5 : 6.5, p.accent, 0.55)}
+${spark(narrow ? 220 : 372, narrow ? 70 : 92, narrow ? 4 : 5, CH[t].star, 0.85)}
+${spark(narrow ? 58 : 118, narrow ? 322 : 300, narrow ? 4 : 4.5, p.accent, 0.45)}
+<path d="M${bx} ${by + (narrow ? 52 : 58)} L${bx - 28} ${by + (narrow ? 68 : 76)} L${bx} ${by + (narrow ? 84 : 94)} Z" fill="${p.card}" stroke="${p.line}" stroke-width="1.5" stroke-linejoin="round"/>
+<rect x="${bx}" y="${by}" width="${bw}" height="${bh}" rx="18" fill="${p.card}" stroke="${p.line}" stroke-width="1.5"/>
+<circle cx="${bx + 22}" cy="${by + 22}" r="4" fill="${p.accent}" opacity="0.7"/>
+<circle cx="${bx + 35}" cy="${by + 22}" r="4" fill="${p.accent}" opacity="0.4"/>
+<circle cx="${bx + 48}" cy="${by + 22}" r="4" fill="${p.accent}" opacity="0.25"/>
+<text x="${mcx}" y="${by + (narrow ? 62 : 74)}" font-size="${narrow ? 19 : 27}" fill="${p.ink}" text-anchor="middle">雨声里写下的，</text>
+<text x="${mcx}" y="${by + (narrow ? 90 : 108)}" font-size="${narrow ? 19 : 27}" fill="${p.ink}" text-anchor="middle">都算数。</text>
+<text x="${mcx}" y="${by + (narrow ? 112 : 126)}" font-family="${SANS}" font-size="${narrow ? 10.5 : 12.5}" fill="${p.muted}" text-anchor="middle">— 把想法做成能跑的小东西</text>
+</g>
+<rect x="0.5" y="0.5" width="${W - 1}" height="${H - 1}" rx="16" fill="none" stroke="${p.line}"/>
+</svg>`;
+}
+
 const files = {};
 for (const t of ['light', 'dark']) {
   for (const narrow of [false, true]) {
     const sfx = narrow ? `narrow-${t}` : t;
     files[`hero-${sfx}.svg`] = hero(t, narrow);
     files[`label-works-${sfx}.svg`] = label(t, narrow, 'SELECTED WORK', '一些作品');
+    files[`label-os-${sfx}.svg`] = label(t, narrow, 'OPEN SOURCE', '开源足迹');
+    files[`mascot-${sfx}.svg`] = mascot(t, narrow);
     files[`label-about-${sfx}.svg`] = label(t, narrow, 'ABOUT', '关于我');
     files[`label-snake-${sfx}.svg`] = label(t, narrow, 'CONTRIBUTIONS', '贡献足迹');
     files[`about-${sfx}.svg`] = about(t, narrow);
