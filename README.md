@@ -87,6 +87,9 @@
 
 ---
 
+## 访问计数
+![](https://count.getloli.com/@github?theme=rule34&padding=8&offset=0&align=top&scale=1.0&pixelated=1&darkmode=auto)
+
 <p align="center">
   <sub>
     <a href="https://github.com/Evernitya?tab=repositories">repos</a> ·
